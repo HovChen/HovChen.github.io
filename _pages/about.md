@@ -87,7 +87,7 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
 
   <div class="pub-card">
     <div class="pub-card__main">
-      <div class="pub-card__title"><a href="https://arxiv.org/abs/2602.21942">Directed Ordinal Diffusion Regularization for Progression-Aware Diabetic Retinopathy Grading</a></div>
+      <div class="pub-card__title"><a href="https://papers.miccai.org/miccai-2026/paper/1292_paper.pdf">Directed Ordinal Diffusion Regularization for Progression-Aware Diabetic Retinopathy Grading</a></div>
       <div class="pub-card__authors"><strong>Huangwei Chen<sup>*</sup></strong>, Junhao Jia<sup>*</sup>, Ruocheng Li, Cunyuan Yang, Wu Li, Xiaotao Pang, Yifei Chen, Haishuai Wang, Jiajun Bu<sup>&dagger;</sup>, Lei Wu<sup>&dagger;</sup></div>
     </div>
     <div class="pub-card__side">
@@ -188,7 +188,7 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
 
   <div class="pub-card">
     <div class="pub-card__main">
-      <div class="pub-card__title"><a href="https://arxiv.org/pdf/2605.22619">GLeVE: Graph-Guided Lesion Grounding with Proposal Verification in 3D CT</a></div>
+      <div class="pub-card__title"><a href="https://papers.miccai.org/miccai-2026/paper/2407_paper.pdf">GLeVE: Graph-Guided Lesion Grounding with Proposal Verification in 3D CT</a></div>
       <div class="pub-card__meta">Shuo Jiang<sup>*</sup>, Yuhao Hong<sup>*</sup>, Chunbo Jiang, Weihong Chen, <strong>Huangwei Chen</strong>, Shenghao Zhu, Beining Wu, Mingxuan Liu, Zhu Zhu, Feiwei Qin<sup>&dagger;</sup>, Min Tan, Yifei Chen<sup>&dagger;</sup></div>
     </div>
     <div class="pub-card__side">
