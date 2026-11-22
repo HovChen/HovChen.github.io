@@ -96,6 +96,12 @@ body { background: #fcfcfb; }
   background: #f5f5f2;
 }
 .sidebar .author__avatar img { padding: 0; border-color: #d5d8d9; box-shadow: 6px 6px 0 #eceeeb; }
+.author__avatar img[src$="profile-defense-2023.jpeg"] {
+  aspect-ratio: 1;
+  height: auto;
+  object-fit: cover;
+  object-position: center bottom;
+}
 .sidebar .author__name { line-height: 1.4; }
 .author__urls a { transition: color 150ms ease; }
 .author__urls a:hover { color: var(--home-accent); }
