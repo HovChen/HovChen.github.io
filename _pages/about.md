@@ -75,55 +75,71 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
 <div class="pub-list">
   <div class="pub-card">
     <div class="pub-card__main">
-      <div class="pub-card__title"><a href="https://aclanthology.org/2026.findings-acl.789/">Beyond the Individual: Virtualizing Multi-Disciplinary Reasoning for Clinical Intake via Collaborative Agents</a></div>
+      <div class="pub-card__title">Beyond the Individual: Virtualizing Multi-Disciplinary Reasoning for Clinical Intake via Collaborative Agents</div>
       <div class="pub-card__authors"><strong>Huangwei Chen</strong>, Wu Li, Junhao Jia, Yining Chen, Xiaotao Pang, Yalong Chen, Gonghui Li, Haishuai Wang<sup>&dagger;</sup>, Jiajun Bu<sup>&dagger;</sup>, Lei Wu<sup>&dagger;</sup></div>
     </div>
     <div class="pub-card__side">
       <div class="pub-card__tags">
         <span class="pub-tag">Findings of ACL 2026</span>
       </div>
+      <div class="pub-card__links">
+        <a href="https://aclanthology.org/2026.findings-acl.789/">Paper</a>
+        <a class="pub-bibtex" href="{{ '/files/bibtex/beyond-individual.bib' | relative_url }}" download="beyond-individual.bib">BibTex</a>
+      </div>
     </div>
   </div>
 
   <div class="pub-card">
     <div class="pub-card__main">
-      <div class="pub-card__title"><a href="https://papers.miccai.org/miccai-2026/paper/1292_paper.pdf">Directed Ordinal Diffusion Regularization for Progression-Aware Diabetic Retinopathy Grading</a></div>
+      <div class="pub-card__title">Directed Ordinal Diffusion Regularization for Progression-Aware Diabetic Retinopathy Grading</div>
       <div class="pub-card__authors"><strong>Huangwei Chen<sup>*</sup></strong>, Junhao Jia<sup>*</sup>, Ruocheng Li, Cunyuan Yang, Wu Li, Xiaotao Pang, Yifei Chen, Haishuai Wang, Jiajun Bu<sup>&dagger;</sup>, Lei Wu<sup>&dagger;</sup></div>
     </div>
     <div class="pub-card__side">
       <div class="pub-card__tags">
         <span class="pub-tag">MICCAI 2026</span>
       </div>
+      <div class="pub-card__links">
+        <a href="https://papers.miccai.org/miccai-2026/paper/1292_paper.pdf">Paper</a>
+        <a class="pub-bibtex" href="{{ '/files/bibtex/ordinal-diffusion.bib' | relative_url }}" download="ordinal-diffusion.bib">BibTex</a>
+      </div>
     </div>
   </div>
 
   <div class="pub-card">
     <div class="pub-card__main">
-      <div class="pub-card__title"><a href="https://arxiv.org/abs/2503.12927">MMLNB: Multi-Modal Learning for Neuroblastoma Subtyping Classification Assisted with Textual Description Generation</a></div>
+      <div class="pub-card__title">MMLNB: Multi-Modal Learning for Neuroblastoma Subtyping Classification Assisted with Textual Description Generation</div>
       <div class="pub-card__authors"><strong>Huangwei Chen<sup>*</sup></strong>, Yifei Chen<sup>*</sup>, Zhenyu Yan, Mingyang Ding, Chenlei Li, Zhu Zhu<sup>&dagger;</sup>, Feiwei Qin<sup>&dagger;</sup></div>
     </div>
     <div class="pub-card__side">
       <div class="pub-card__tags">
         <span class="pub-tag">Biomedical Signal Processing and Control</span>
       </div>
-    </div>
-  </div>
-
-  <div class="pub-card">
-    <div class="pub-card__main">
-      <div class="pub-card__title"><a href="https://doi.org/10.1016/j.knosys.2026.116261">PathLens: A Lightweight Multimodal Reasoner for In-Depth Pathology Insights</a></div>
-      <div class="pub-card__authors">Zhu Zhu<sup>*</sup>, <strong>Huangwei Chen<sup>*</sup></strong>, Zhenyu Yan<sup>*</sup>, Donghao Zhang, Yueyi Wu, Yuqi Zhan, Weihao Cheng, Manli Zhao, Weizhong Gu, Yifei Chen, Feiwei Qin<sup>&dagger;</sup>, Gang Yu<sup>&dagger;</sup></div>
-    </div>
-    <div class="pub-card__side">
-      <div class="pub-card__tags">
-        <span class="pub-tag">Knowledge-Based Systems</span>
+      <div class="pub-card__links">
+        <a href="https://arxiv.org/abs/2503.12927">Paper</a>
+        <a class="pub-bibtex" href="{{ '/files/bibtex/mmlnb.bib' | relative_url }}" download="mmlnb.bib">BibTex</a>
       </div>
     </div>
   </div>
 
   <div class="pub-card">
     <div class="pub-card__main">
-      <div class="pub-card__title"><a href="https://arxiv.org/abs/2603.01131">MedCollab: Causal-Driven Multi-Agent Collaboration for Full-Cycle Clinical Diagnosis via IBIS-Structured Argumentation</a></div>
+      <div class="pub-card__title">PathLens: A Lightweight Multimodal Reasoner for In-Depth Pathology Insights</div>
+      <div class="pub-card__authors">Zhu Zhu<sup>*</sup>, <strong>Huangwei Chen<sup>*</sup></strong>, Zhenyu Yan<sup>*</sup>, Donghao Zhang, Yueyi Wu, Yuqi Zhan, Weihao Cheng, Manli Zhao, Weizhong Gu, Yifei Chen, Feiwei Qin<sup>&dagger;</sup>, Gang Yu<sup>&dagger;</sup></div>
+    </div>
+    <div class="pub-card__side">
+      <div class="pub-card__tags">
+        <span class="pub-tag">Knowledge-Based Systems</span>
+      </div>
+      <div class="pub-card__links">
+        <a href="https://doi.org/10.1016/j.knosys.2026.116261">Paper</a>
+        <a class="pub-bibtex" href="{{ '/files/bibtex/pathlens.bib' | relative_url }}" download="pathlens.bib">BibTex</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="pub-card">
+    <div class="pub-card__main">
+      <div class="pub-card__title">MedCollab: Causal-Driven Multi-Agent Collaboration for Full-Cycle Clinical Diagnosis via IBIS-Structured Argumentation</div>
       <div class="pub-card__authors">Yuqi Zhan<sup>*</sup>, Xinyue Wu<sup>*</sup>, Tianyu Lin, Yutong Bao, Xiaoyu Wang, Weihao Cheng, <strong>Huangwei Chen<sup>&dagger;</sup></strong>, Feiwei Qin<sup>&dagger;</sup>, Zhu Zhu<sup>&dagger;</sup></div>
     </div>
     <div class="pub-card__side">
@@ -131,12 +147,16 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
         <span class="pub-tag">NLPCC 2026</span>
         <span class="pub-tag pub-tag--highlight">Oral</span>
       </div>
+      <div class="pub-card__links">
+        <a href="https://arxiv.org/abs/2603.01131">Paper</a>
+        <a class="pub-bibtex" href="{{ '/files/bibtex/medcollab.bib' | relative_url }}" download="medcollab.bib">BibTex</a>
+      </div>
     </div>
   </div>
 
   <div class="pub-card">
     <div class="pub-card__main">
-      <div class="pub-card__title"><a href="https://aclanthology.org/2026.acl-long.290/">SCOUT: Selective Coupling via Optimal Unbalanced Transport for Interpretable Text Classification</a></div>
+      <div class="pub-card__title">SCOUT: Selective Coupling via Optimal Unbalanced Transport for Interpretable Text Classification</div>
       <div class="pub-card__authors">Junhao Jia, Hanwen Zheng, Yueyi Wu, <strong>Huangwei Chen</strong>, Haishuai Wang, Jiajun Bu<sup>&dagger;</sup>, Lei Wu<sup>&dagger;</sup></div>
     </div>
     <div class="pub-card__side">
@@ -145,12 +165,16 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
         <span class="pub-tag pub-tag--highlight">Oral</span>
         <span class="pub-tag pub-tag--highlight">Award Candidate</span>
       </div>
+      <div class="pub-card__links">
+        <a href="https://aclanthology.org/2026.acl-long.290/">Paper</a>
+        <a class="pub-bibtex" href="{{ '/files/bibtex/scout.bib' | relative_url }}" download="scout.bib">BibTex</a>
+      </div>
     </div>
   </div>
 
   <div class="pub-card">
     <div class="pub-card__main">
-      <div class="pub-card__title"><a href="https://ieeexplore.ieee.org/abstract/document/11464862">Geodesic Prototype Matching via Diffusion Maps for Interpretable Fine-Grained Recognition</a></div>
+      <div class="pub-card__title">Geodesic Prototype Matching via Diffusion Maps for Interpretable Fine-Grained Recognition</div>
       <div class="pub-card__authors">Junhao Jia, Yunyou Liu, Yifei Sun, <strong>Huangwei Chen</strong>, Feiwei Qin<sup>&dagger;</sup>, Changmiao Wang, Yong Peng</div>
     </div>
     <div class="pub-card__side">
@@ -158,18 +182,26 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
         <span class="pub-tag">ICASSP 2026</span>
         <span class="pub-tag pub-tag--highlight">Oral</span>
       </div>
+      <div class="pub-card__links">
+        <a href="https://ieeexplore.ieee.org/abstract/document/11464862">Paper</a>
+        <a class="pub-bibtex" href="{{ '/files/bibtex/geoproto.bib' | relative_url }}" download="geoproto.bib">BibTex</a>
+      </div>
     </div>
   </div>
 
   <div class="pub-card">
     <div class="pub-card__main">
-      <div class="pub-card__title"><a href="https://doi.org/10.1016/S0302-2838(26)00476-8">UroMAS: A multi-agent system for automated patient interview, clinical documentation, and initial management planning in urolithiasis</a></div>
+      <div class="pub-card__title">UroMAS: A multi-agent system for automated patient interview, clinical documentation, and initial management planning in urolithiasis</div>
       <div class="pub-card__meta">Yining Chen, <strong>Huangwei Chen</strong>, Yalong Chen, Junyao Xu, Lifeng Ding, Lei Wu, Jiajun Bu, Gonghui Li<sup>&dagger;</sup></div>
     </div>
     <div class="pub-card__side">
       <div class="pub-card__tags">
         <span class="pub-tag">EAU 2026</span>
         <span class="pub-tag pub-tag--highlight">Oral</span>
+      </div>
+      <div class="pub-card__links">
+        <a href="https://doi.org/10.1016/S0302-2838(26)00476-8">Paper</a>
+        <a class="pub-bibtex" href="{{ '/files/bibtex/uromas.bib' | relative_url }}" download="uromas.bib">BibTex</a>
       </div>
     </div>
   </div>
@@ -183,12 +215,15 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
       <div class="pub-card__tags">
         <span class="pub-tag">ACM MM 2026</span>
       </div>
+      <div class="pub-card__links">
+        <a class="pub-bibtex" href="{{ '/files/bibtex/rare.bib' | relative_url }}" download="rare.bib">BibTex</a>
+      </div>
     </div>
   </div>
 
   <div class="pub-card">
     <div class="pub-card__main">
-      <div class="pub-card__title"><a href="https://papers.miccai.org/miccai-2026/paper/2407_paper.pdf">GLeVE: Graph-Guided Lesion Grounding with Proposal Verification in 3D CT</a></div>
+      <div class="pub-card__title">GLeVE: Graph-Guided Lesion Grounding with Proposal Verification in 3D CT</div>
       <div class="pub-card__meta">Shuo Jiang<sup>*</sup>, Yuhao Hong<sup>*</sup>, Chunbo Jiang, Weihong Chen, <strong>Huangwei Chen</strong>, Shenghao Zhu, Beining Wu, Mingxuan Liu, Zhu Zhu, Feiwei Qin<sup>&dagger;</sup>, Min Tan, Yifei Chen<sup>&dagger;</sup></div>
     </div>
     <div class="pub-card__side">
@@ -198,29 +233,41 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
         <span class="pub-tag pub-tag--highlight">MICCAI Best Paper and Young Scientist Award Candidate</span>
         <span class="pub-tag pub-tag--highlight">Shortlist (Top 0.5%)</span>
       </div>
-    </div>
-  </div>
-
-  <div class="pub-card">
-    <div class="pub-card__main">
-      <div class="pub-card__title"><a href="https://arxiv.org/abs/2602.23752">Unsupervised Causal Prototypical Networks for De-biased Interpretable Dermoscopy Diagnosis</a></div>
-      <div class="pub-card__authors">Junhao Jia, Yueyi Wu, <strong>Huangwei Chen</strong>, Haodong Jing, Haishuai Wang<sup>&dagger;</sup>, Jiajun Bu, Lei Wu<sup>&dagger;</sup></div>
-    </div>
-    <div class="pub-card__side">
-      <div class="pub-card__tags">
-        <span class="pub-tag">arXiv preprint (2026)</span>
+      <div class="pub-card__links">
+        <a href="https://papers.miccai.org/miccai-2026/paper/2407_paper.pdf">Paper</a>
+        <a class="pub-bibtex" href="{{ '/files/bibtex/gleve.bib' | relative_url }}" download="gleve.bib">BibTex</a>
       </div>
     </div>
   </div>
 
   <div class="pub-card">
     <div class="pub-card__main">
-      <div class="pub-card__title"><a href="https://arxiv.org/abs/2603.27584">Sci-Mind: Cognitively-Inspired Adversarial Debate for Autonomous Mathematical Modeling</a></div>
+      <div class="pub-card__title">Unsupervised Causal Prototypical Networks for De-biased Interpretable Dermoscopy Diagnosis</div>
+      <div class="pub-card__authors">Junhao Jia, Yueyi Wu, <strong>Huangwei Chen</strong>, Haodong Jing, Haishuai Wang<sup>&dagger;</sup>, Jiajun Bu, Lei Wu<sup>&dagger;</sup></div>
+    </div>
+    <div class="pub-card__side">
+      <div class="pub-card__tags">
+        <span class="pub-tag">arXiv preprint (2026)</span>
+      </div>
+      <div class="pub-card__links">
+        <a href="https://arxiv.org/abs/2602.23752">Paper</a>
+        <a class="pub-bibtex" href="{{ '/files/bibtex/ucpn.bib' | relative_url }}" download="ucpn.bib">BibTex</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="pub-card">
+    <div class="pub-card__main">
+      <div class="pub-card__title">Sci-Mind: Cognitively-Inspired Adversarial Debate for Autonomous Mathematical Modeling</div>
       <div class="pub-card__authors">Junhao Jia, <strong>Huangwei Chen</strong>, Ruiying Sun, Yanhui Song, Haishuai Wang<sup>&dagger;</sup>, Jiajun Bu, Lei Wu<sup>&dagger;</sup></div>
     </div>
     <div class="pub-card__side">
       <div class="pub-card__tags">
         <span class="pub-tag">arXiv preprint (2026)</span>
+      </div>
+      <div class="pub-card__links">
+        <a href="https://arxiv.org/abs/2603.27584">Paper</a>
+        <a class="pub-bibtex" href="{{ '/files/bibtex/scimind.bib' | relative_url }}" download="scimind.bib">BibTex</a>
       </div>
     </div>
   </div>

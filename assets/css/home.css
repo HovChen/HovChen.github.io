@@ -62,7 +62,6 @@ body {
 .pub-card { padding: 0.9rem 0; border-bottom-color: var(--home-line); }
 .pub-card:last-child { padding-bottom: 0.9rem; }
 .pub-card__title { font-weight: 650; line-height: 1.45; }
-.pub-card__title a { color: var(--home-ink); }
 .pub-card__authors { color: var(--home-muted); }
 .pub-tag { line-height: 1.5; color: #46515c; }
 .pub-note { padding-bottom: 0.55rem; }
@@ -136,6 +135,20 @@ body { background: #fcfcfb; }
 .pub-card:hover { background-color: #f8f8f5; }
 .pub-card__title { font-size: 1em; letter-spacing: -0.015em; }
 .pub-card__authors { line-height: 1.6; }
+.pub-card__links { display: flex; align-items: center; gap: 0.65rem; font-size: 0.78em; }
+.pub-card__links a + a::before { content: "·"; display: inline-block; margin-right: 0.65rem; color: var(--home-muted); }
+.pub-citation { width: min(44rem, calc(100% - 2rem)); max-height: calc(100dvh - 2rem); padding: 1.25rem; border: 1px solid var(--home-line); border-radius: 4px; color: var(--home-ink); background: #fff; }
+.pub-citation::backdrop { background: rgb(20 27 32 / 45%); }
+.pub-citation__header, .pub-citation__actions { display: flex; align-items: center; gap: 1rem; }
+.pub-citation__header { justify-content: space-between; }
+.pub-citation__header h2 { margin: 0; font-size: 1.2rem; }
+.pub-citation button { margin: 0; padding: 0.4rem 0.7rem; border: 1px solid var(--home-line); border-radius: 3px; color: var(--home-ink); background: #f5f6f7; font: inherit; cursor: pointer; }
+.pub-citation button:disabled { opacity: 0.5; cursor: wait; }
+.pub-citation__title { margin: 0.8rem 0; font-size: 0.9rem; line-height: 1.5; }
+.pub-citation pre { max-height: 50dvh; overflow: auto; padding: 1rem; background: #f5f6f7; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 0.75rem; }
+.pub-citation__actions { flex-wrap: wrap; font-size: 0.8rem; }
+.pub-citation__actions a { color: var(--home-accent); }
+.pub-citation__actions [role="status"] { color: var(--home-muted); }
 .pub-card__tags {
   gap: 0.35rem 1rem;
   /* Separators sit in the gap; clipping hides them at each new row's start. */

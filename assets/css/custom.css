@@ -219,17 +219,6 @@ a {
   font-weight: 600;
 }
 
-.pub-card__title a {
-  color: inherit;
-  font-weight: inherit;
-  text-decoration: none;
-}
-
-.pub-card__title a:hover {
-  color: #cc1f03;
-  text-decoration: none;
-}
-
 .pub-card__authors,
 .pub-card__meta {
   margin-top: 0.2rem;
