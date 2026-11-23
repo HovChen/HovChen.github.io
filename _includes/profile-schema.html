@@ -1,0 +1,48 @@
+{% assign profile_url = '/' | absolute_url %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": {{ profile_url | append: '#profile' | jsonify }},
+      "url": {{ profile_url | jsonify }},
+      "name": {{ page.title | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "inLanguage": "en",
+      "mainEntity": { "@id": {{ profile_url | append: '#person' | jsonify }} }
+    },
+    {
+      "@type": "Person",
+      "@id": {{ profile_url | append: '#person' | jsonify }},
+      "name": "Huangwei Chen",
+      "alternateName": "陈黄未",
+      "url": {{ profile_url | jsonify }},
+      "image": {{ site.author.avatar | prepend: '/images/' | absolute_url | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "jobTitle": "Ph.D. student",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "EAGLE-Lab",
+        "url": "https://eagle.zju.edu.cn/",
+        "parentOrganization": {
+          "@type": "CollegeOrUniversity",
+          "name": "Zhejiang University",
+          "url": "https://www.zju.edu.cn/"
+        }
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Hangzhou Dianzi University",
+        "url": "https://www.hdu.edu.cn/"
+      },
+      "knowsAbout": ["Medical artificial intelligence", "Multimodal large language models", "AI agents"],
+      "sameAs": [
+        {{ site.author.googlescholar | jsonify }},
+        {{ site.author.orcid | jsonify }},
+        {{ site.author.github | prepend: 'https://github.com/' | jsonify }}
+      ]
+    }
+  ]
+}
+</script>

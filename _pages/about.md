@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: "Huangwei Chen (陈黄未)"
+description: "Huangwei Chen (陈黄未) is a Ph.D. student in EAGLE-Lab at Zhejiang University, researching medical AI, multimodal large language models, and AI agents. Explore his publications and academic activities."
 author_profile: true
 redirect_from:
   - /about/
@@ -37,7 +38,7 @@ redirect_from:
   }
 </style>
 
-I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang University](https://www.zju.edu.cn/), jointly supervised by [Jianfeng Zhang (张建锋)](https://baike.baidu.com/item/%E5%BC%A0%E5%BB%BA%E9%94%8B/16602152) and [Prof. Haishuai Wang (王海帅)](https://person.zju.edu.cn/haishuaiwang). I received my B.Eng. degree in Computer Science and Technology from [Hangzhou Dianzi University](https://www.hdu.edu.cn/) in 2026, where I was supervised by [Prof. Feiwei Qin (秦飞巍)](https://faculty.hdu.edu.cn/jsjxy/qfw/main.htm) from [HDU-3DV-Lab](https://github.com/hdu-3dv/hdu-3dv.github.io). My academic interests lie in **Medical AI**, **MLLMs** and **AI Agent**.
+I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang University](https://www.zju.edu.cn/), jointly supervised by [Jianfeng Zhang (张建锋)](https://baike.baidu.com/item/%E5%BC%A0%E5%BB%BA%E9%94%8B/16602152) and [Prof. Haishuai Wang (王海帅)](https://person.zju.edu.cn/haishuaiwang). I received my B.Eng. degree in Computer Science and Technology from [Hangzhou Dianzi University](https://www.hdu.edu.cn/) in 2026, where I was supervised by [Prof. Feiwei Qin (秦飞巍)](https://faculty.hdu.edu.cn/jsjxy/qfw/main.htm) from [HDU-3DV-Lab](https://github.com/hdu-3dv/hdu-3dv.github.io). My academic interests lie in **Medical AI**, **Multimodal Large Language Models (MLLMs)** and **AI Agents**.
 
 ## News {#news}
 <div class="news-feed">
@@ -324,4 +325,10 @@ Reviewer: NeurIPS 2026, EMNLP 2026, NLPCC 2026, ICLR 2027
       <img src="/images/2024剑桥火车站.JPG" alt="2024剑桥火车站" class="gallery-img" />
     </div>
   </div>
+</div>
+
+## Visitors {#visitors}
+
+<div class="visitor-map" aria-label="Visitor map">
+  <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=qQIIxBccOiUnjAAbAmGJQK98gTFKuN0-FvFi2qn3ipQ&amp;cl=ffffff&amp;w=a"></script>
 </div>
