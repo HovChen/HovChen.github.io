@@ -43,6 +43,7 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
 ## News {#news}
 <div class="news-feed">
 	<ul>
+    <li><i>2026.12</i>: &nbsp;🎉🎉 Our paper has been accepted by <a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a>!</li>
     <li><i>2026.09</i>: &nbsp;🎉🎉 Our paper for <a href="https://conferences.miccai.org/2026/en/">MICCAI 2026</a> has been selected as a candidate for the <strong>MICCAI Best Paper and Young Scientist Award</strong>!</li>
     <li><i>2026.08</i>: &nbsp;🎉🎉 Our paper for <a href="http://tcci.ccf.org.cn/conference/2026/">NLPCC 2026</a> has been selected for <strong>Oral Presentation</strong>!</li>
     <li><i>2026.08</i>: &nbsp;🎉🎉 Our paper has been accepted by <a href="http://tcci.ccf.org.cn/conference/2026/">NLPCC 2026</a>!</li>
@@ -134,6 +135,22 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
       <div class="pub-card__links">
         <a href="https://doi.org/10.1016/j.knosys.2026.116261">Paper</a>
         <a class="pub-bibtex" href="{{ '/files/bibtex/pathlens.bib' | relative_url }}" download="pathlens.bib">BibTex</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="pub-card">
+    <div class="pub-card__main">
+      <div class="pub-card__title">RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation</div>
+      <div class="pub-card__authors">Yue He, Zuyi Long, Tianyu Lin, Yumeng Guo, <strong>Huangwei Chen<sup>&dagger;</sup></strong>, Feiwei Qin<sup>&dagger;</sup>, Zhu Zhu<sup>&dagger;</sup></div>
+    </div>
+    <div class="pub-card__side">
+      <div class="pub-card__tags">
+        <span class="pub-tag">AAAI 2027</span>
+      </div>
+      <div class="pub-card__links">
+        <a href="">Paper</a>
+        <!-- <a class="pub-bibtex" href="{{ '/files/bibtex/medcollab.bib' | relative_url }}" download="medcollab.bib">BibTex</a> -->
       </div>
     </div>
   </div>
